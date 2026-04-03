@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ser Fit</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FONDO GENERAL */
+body{
+    background: #0f172a;
+    color: #d1d5db;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:15px 40px;
+    background: #111827;
+}
+
+/* LOGO NAV */
+.logo{
+    font-size:20px;
+    font-weight:bold;
+    color:#e5e7eb;
+}
+
+/* MENÚ */
+.menu a{
+    color:#9ca3af;
+    margin:0 15px;
+    text-decoration:none;
+}
+
+.menu a:hover{
+    color:#ffffff;
+}
+
+/* DROPDOWN */
+.dropdown{
+    position:relative;
+    display:inline-block;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    background:#1f2933;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.dropdown-content a{
+    display:block;
+    padding:10px 20px;
+    color:#d1d5db;
+}
+
+.dropdown-content a:hover{
+    background:#374151;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+/* HEADER (LOGO + ESLOGAN) */
+.header{
+    text-align:center;
+    padding:40px 20px;
+    background:#020617;
+}
+
+.header img{
+    width:120px;
+    margin-bottom:10px;
+}
+
+.header h1{
+    color:#e5e7eb;
+    font-size:40px;
+}
+
+.header p{
+    color:#9ca3af;
+    font-size:18px;
+    margin-top:10px;
+    letter-spacing:2px;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.hero h1{
+    font-size:35px;
+    color:#e5e7eb;
+}
+
+.hero p{
+    margin-top:10px;
+    color:#9ca3af;
+}
+
+/* PRODUCTOS */
+.productos-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background-color: #020617;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* TARJETAS */
+.producto-card {
+    width: 200px;
+    background-color: #111827;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    color:#d1d5db;
+    transition:0.3s;
+}
+
+.producto-card:hover{
+    transform: scale(1.05);
+}
+
+.producto-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.producto-card h3{
+    margin-top:10px;
+    color:#e5e7eb;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">SER FIT</div>
+
+    <div class="menu">
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+
+        <div class="dropdown">
+            <a href="#">Categorías ▼</a>
+            <div class="dropdown-content">
+                <a href="accesorios.html">Accesorios</a>
+                <a href="cardio.html">Cardio</a>
+                <a href="fuerza.html">Fuerza</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- LOGO + ESLOGAN -->
+<div class="header">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGgOU3d6ZOb31F0olc9F2gvRxNfe8zsniB8Q&s" alt="Ser Fit ">
+
+                     <h1>BIENVENIDOS</h1>
+                     <p>EQUIPAMOS TU FUERZA</p>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Categorías</h1>
+    <p>EXPLORA NUESTROS PRODUCTOS</p>
+</div>
+
+<!-- PRODUCTOS -->
+<div class="productos-container">
+
+    <div class="producto-card">
+        <img src="https://image.made-in-china.com/202f0j00COZioqwJPBpg/Professional-Gym-Accessories-for-Bodybuilding-Use-Hex-Dumbbell-Health-Tech-Dumbbells.webp">
+        <h3>ACCESORIOS</h3>
+    </div>
+
+    <div class="producto-card">
+        <img src="https://static.nike.com/a/images/f_auto,cs_srgb/w_1536,c_limit/66c369ce-48bf-45ed-bba6-d9479d5173c9/pesas-libres-vs-m%C3%A1quinas-%C2%BFcu%C3%A1l-es-el-mejor-entrenamiento.jpg">
+        <h3>fuerza</h3>
+    </div>
+
+    <div class="producto-card">
+        <img src="https://static.nike.com/a/images/f_auto,cs_srgb/w_1536,c_limit/fff30ce6-b0e1-46d6-9ade-cc8feb711c05/%C2%BFdeber%C3%ADas-hacer-cardio-antes-o-despu%C3%A9s-del-entrenamiento-con-pesas.jpg">
+        <h3>CARDIO</h3>
+    </div>
+
+</div>
+
+
+
+    <div class="productos-container">
+      
+
+
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_608891-MLB85887172083_062025-O.webp" alt="Yoga Balón Pilates">
+            <p>YOGA BALÓN PILATES<br>PELOTA GIMNASIA 65 CM</p>
+        </div>
+
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_608891-MLB85887172083_062025-O.webp" alt="Yoga Balón Pilates">
+            <p>YOGA BALÓN PILATES<br>PELOTA GIMNASIA 75 CM</p>
+        </div>
+
+        <div class="producto-card">
+            <img src="https://m.media-amazon.com/images/I/713aAORogFL._AC_SL1500_.jpg" alt="ALMOHADILLA BARRAS, PESAS, PROTECTOR DE CUELLO">
+            <p>ALMOHADILLA BARRAS, PESAS, PROTECTOR DE CUELLO</p>
+        </div>
+
+        <div class="producto-card">
+            <img src="https://rlgrips.com/wp-content/uploads/2022/05/img_principal-negro-copia.jpg" alt="Almohadilla Barral">
+            <p>ALMOHADILLA BARRAL<br>PEDAL PROTECTOR DE CUELLO</p>
+        </div>
+
+        <div class="producto-card">
+            <img src="https://importadoradali.cl/wp-content/uploads/2022/03/balon-medicinal-10kgs.jpg"
+            <p>BALON MEDICINAL CON DOBLE AGARRE 10 KG</p>
+        </div>
+
+
+      <div class="producto-card">
+           <img src="https://realfitnessperu.com/wp-content/uploads/2023/08/4-1.webp"
+           <P>BALON MEDICINAL CON DOBLE AGARRE 4 KG</P>
+       </div>
+       <div class="producto-card">
+           <img src="https://http2.mlstatic.com/D_NQ_NP_725588-MCO78568723180_082024-O.webp"
+           <P>BALON MEDICINAL CON DOBLE AGARRE 6 KG</P>
+       </div>
+
+   <div class="producto-card">
+            <img src="https://importadoradali.cl/wp-content/uploads/2022/04/balon-medicinal-8kgs.jpg" 
+            <p>BANDA ELASTICA 13 MM></p>
+          </div>
+
+       <div class="producto-card">
+            <img src="https://dojiw2m9tvv09.cloudfront.net/21090/product/X_bandaelasticacalistenia1643.png?72&t=1774158775" 
+            <p>BALON MEDICINAL CON DOBLE AGARRE 8 KG></p>
+          </div>
+
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_Q_NP_2X_836116-MCO106025446607_012026-P.webp" 
+            <p>BANDA ELASTICA 32 MM></p>
+</div>
+
+ <div class="producto-card">
+            <img src="https://i5.walmartimages.com/asr/9978ac44-8e7f-428a-8976-b0e09a06fbb4.6078041a0297d9090a08d81055f3950a.jpeg?odnHeight=612&odnWidth=612&odnBg=FFFFFF" 
+            <p>>BANDA ELASTICA 6.4 MM</p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://evolutionfitness.co/wp-content/uploads/2022/08/bandas-de-poder-evo.jpg" 
+            <p>BANDA ELASTICA 64 MM></p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_850833-MLA99590972212_122025-O.webp"
+            <p>BANDAS ELASTICA DE RESISTENCIA X 5 UNIDADES></p>
+</div>
+
+      <div class="producto-card">
+            <img src="https://exitocol.vtexassets.com/arquivos/ids/18144831/kit-3-bandas-elasticas-de-resistencia-en-tela-para-ejercicio.jpg?v=638179745171670000"
+            <p>BANDAS P EJERCICIO TELA 3 PIEZAS></p>
+</div>
+       <div class="producto-card">
+            <img src="https://deportesregol.com/cdn/shop/files/2624-Barra-Olimpica-150Cm.jpg?v=1742200361&width=600" 
+            <p>BARRA OLIMPICA 150 CM> </p>
+</div>
+
+      <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_783850-MCO106733840548_022026-O.webp"
+            <p>BARRA OLIMPICA SEMIPROFESIONAL 220 CM> </p>
+</div>
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_Q_NP_890527-MLU71709911365_092023-O.webp" 
+            <p>BARRA Z OLIMPICA> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://distriurbancolombia.com/wp-content/uploads/2024/11/base-landmine-soporte-para-barra-1-y-2-anclaje-para-soga.png" 
+            <p>BASE LANDMINE SOPORTE PARA BARRA 1″ Y 2″ ANCLAJE PARA SOGA> </p>
+</div>
+       <div class="producto-card">
+            <img src="https://cdnx.jumpseller.com/mgm-importaciones/image/40431243/Mesa_de_trabajo_1Cinturon20230907-12710-3ep18w.jpg?1696433802"
+            <p>CINTURON DE POTENCIA PARA GIMNASIO DE CUERO> </p>
+</div>
+
+      <div class="producto-card">
+            <img src="https://www.fitnesstech.pt/cdn/shop/files/fitness-tech-cuerda-de-combate-batalla-3.jpg?v=1689582814&width=1080" 
+            <p>CUERDA COMBATE CROSS TRAINING 12M X 50MM NEGRO Y AMARILLO> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://i5.walmartimages.com/asr/c6e125f2-62d2-423e-9338-a3427d48bd3e.6d2452a0a9bbf6a4a5fdea12561e64fa.png?odnHeight=612&odnWidth=612&odnBg=FFFFFF" 
+            <p>CUERDA PARA SALTAR ASAS AJUSTABLES> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_651033-MLA71331441264_082023-O.webp" 
+            <p>DISCO OLIMPICO RECUBIERTO EN CAUCHO 10 KG> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_934457-MLU92198401818_092025-O.webp" 
+            <p>DISCO OLIMPICO RECUBIERTO EN CAUCHO 15 KG> </p>
+</div>
+
+     <div class="producto-card">   
+         <img src="https://fitnessproject.com.co/wp-content/uploads/2023/11/img_8048-800x800.jpeg" 
+            <p>DISCO OLIMPICO RECUBIERTO EN CAUCHO 2.5 KG> </p>
+           </div>
+
+
+       <div class="producto-card">
+            <img src="https://vioksport.es/wp-content/uploads/2021/02/disco-con-agarre-caucho.jpg" 
+            <p>DISCO OLIMPICO RECUBIERTO EN CAUCHO 20 KG>> </p>
+          </div>
+
+       <div class="producto-card">
+            <img src="https://fitnessproject.com.co/wp-content/uploads/2023/11/img_8048-800x800.jpeg"   
+         <p>DISCO OLIMPICO RECUBIERTO EN CAUCHO 25 KG>> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_673093-MLA71374749771_082023-O.webp"
+            <p>DISCO OLIMPICO RECUBIERTO EN CAUCHO 5 KG>> </p>
+</div>
+
+        <div class="producto-card">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.9TTtaBSbxb051brKQIkVdQHaHa?pid=Api&P=0&h=180" 
+            <p>GUANTES DEPORTIVOS MEDIO DEDO> </p>
+</div>
+
+
+       <div class="producto-card">
+            <img src="https://imagedelivery.net/4fYuQyy-r8_rpBpcY7lH_A/falabellaCL/129501798_01/public"
+            <p>KIT DE BANDAS ELASTICAS DE RESISTENCIA 5 NIVELES> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://casaocho.cl/wp-content/uploads/2021/06/Set-mancuernas-20-kg.png"
+            <p>KIT DE MANCUERNAS 20 KG> </p>
+</div>
+
+    <div class="producto-card">
+            <img src="https://worldsport.com.co/4930-large_default/kit-mancuernas-cromadas-15kg.jpg" 
+            <p>KIT DE MANCUERNAS CROMADAS 15 KG> </p>
+</div>
+
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_711606-MLU74199005538_012024-O.webp"
+            <p>KIT PESAS RUSAS> </p>
+</div>
+
+      <div class="producto-card"> 
+           <img src="https://tse4.mm.bing.net/th/id/OIP.R1ixk2QJkcDPChiCQwkB2QHaHa?pid=Api&P=0&h=180"
+            <p>LAZO CUERDA PARA SALTAR> </p>
+</div>
+
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_759495-MLC49953165431_052022-O.webp"
+           <p>MANCUERNA HEXAGONAL 10 KG> </p>
+</div>
+
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_759495-MLC49953165431_052022-O.webp"
+            <p>MANCUERNA HEXAGONAL 12.5 KG> </p>
+</div>
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_759495-MLC49953165431_052022-O.webp"
+           <p>MANCUERNA HEXAGONAL 15 KG> </p>
+</div>
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_759495-MLC49953165431_052022-O.webp" 
+           <p>MANCUERNA HEXAGONAL 17.5 KG> </p>
+</div>
+ <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_759495-MLC49953165431_052022-O.webp"
+           <p>MANCUERNA HEXAGONAL 20 KG> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_759495-MLC49953165431_052022-O.webp"
+           <p>MANCUERNA HEXAGONAL 22.5 KG> </p>
+</div>
+
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_759495-MLC49953165431_052022-O.webp"
+           <p>MANCUERNA HEXAGONAL 27.5 KG> </p>
+</div>
+
+
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_759495-MLC49953165431_052022-O.webp"
+           <p>MANCUERNA HEXAGONAL 30 KG> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_759495-MLC49953165431_052022-O.webp"
+           <p>MANCUERNA HEXAGONAL 5 KG> </p>
+</div>
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_759495-MLC49953165431_052022-O.webp"
+           <p>MANCUERNA HEXAGONAL 7.5 KG> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_761611-MPE33014272436_112019-F.jpg" 
+           <p>PESA RUSA PREMIUM 10 KG> </p>
+</div>
+
+
+<<div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_761611-MPE33014272436_112019-F.jpg"
+           <p>PESA RUSA PREMIUM 12 KG> </p>
+</div>
+
+      <div class="producto-card">  
+          <img src="https://http2.mlstatic.com/D_NQ_NP_761611-MPE33014272436_112019-F.jpg"
+           <p>PESA RUSA PREMIUM 14 KG> </p>
+</div>
+
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_761611-MPE33014272436_112019-F.jpg"
+           <p>PESA RUSA PREMIUM 16 KG> </p>
+</div>
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_761611-MPE33014272436_112019-F.jpg"
+           <p>PESA RUSA PREMIUM 18 KG> </p>
+</div>
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_761611-MPE33014272436_112019-F.jpg" "300" height="200" "alt="Recuerdo 6">
+           <p>PESA RUSA PREMIUM 20 KG> </p>
+</div>
+    <div class="producto-card">   
+         <img src="https://http2.mlstatic.com/D_NQ_NP_761611-MPE33014272436_112019-F.jpg"
+           <p>PESA RUSA PREMIUM 4 KG> </p>
+</div>
+
+<div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_761611-MPE33014272436_112019-F.jpg"
+           <p>PESA RUSA PREMIUM 6 KG> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_761611-MPE33014272436_112019-F.jpg"
+           <p>PESA RUSA PREMIUM 8 KG> </p>
+</div>
+
+<div class="producto-card">
+            <img src="https://vercatalogo101.nyc3.digitaloceanspaces.com/images/exerfitnessstore/19c2abbbdd6-exerfitnessstore-o579cxca9t9-6ya5v7l9hei.png"
+           <p>RACK PIRAMIDAL PARA DISCOS OLIMPICOS> </p>
+</div>
+
+       <div class="producto-card">
+            <img src="https://www.corpomachine.com/Files/48757/Img/20/estante-tipo-piramide-aerobic-fitness-01-zoom.png" 
+           <p>RACK TIPO PIRAMIDE PARA 10 PARES DE MANCUERNAS> </p>
+
+</div>
+
+
+
+      <div class="producto-card">
+            <img src="https://i5.walmartimages.com.mx/mg/gm/3pp/asr/d786d98c-4408-4f35-aa0b-978f2dfdd54c.2b54c33de37146d63c95d0be1a6da8ed.jpeg?odnHeight=2000&odnWidth=2000&odnBg=ffffff"
+           <p>RUEDA DE EJERCICIOPARA ENTRENAMIENTO> </p>
+
+</div>
+
+        <div class="producto-card">
+            <img src="https://distriurbancolombia.com/wp-content/uploads/2024/11/rueda-para-abdominales-sencilla-doble-rueda.jpg"
+           <p>RUEDA PARA ABDOMINALES> </p>
+
+</div>
+
+        <div class="producto-card">
+            <img src="https://unisportsichel.com/wp-content/uploads/2022/01/Power-Bag-Sand-bag--550x550.jpg"
+           <p>SANDBAGS / SACO DE CROSSFIT 10 KG> </p>
+
+</div>
+
+       <div class="producto-card">
+            <img src="https://unisportsichel.com/wp-content/uploads/2022/01/Power-Bag-Sand-bag--550x550.jpg"
+           <p>SANDBAGS / SACO DE CROSSFIT 15 KG> </p>
+
+</div>
+       <div class="producto-card">
+            <img src="https://unisportsichel.com/wp-content/uploads/2022/01/Power-Bag-Sand-bag--550x550.jpg" "300" heig
+           <p>SANDBAGS / SACO DE CROSSFIT 20 KG> </p>
+
+</div>
+
+        <div class="producto-card">
+            <img src="https://unisportsichel.com/wp-content/uploads/2022/01/Power-Bag-Sand-bag--550x550.jpg"
+           <p>SANDBAGS / SACO DE CROSSFIT 25 KG> </p>
+
+</div>
+
+      <div class="producto-card">
+            <img src="https://unisportsichel.com/wp-content/uploads/2022/01/Power-Bag-Sand-bag--550x550.jpg" 
+           <p>SANDBAGS / SACO DE CROSSFIT 30 KG> </p>
+
+</div>
+
+        <div class="producto-card">
+            <img src="https://unisportsichel.com/wp-content/uploads/2022/01/Power-Bag-Sand-bag--550x550.jpg"
+           <p>SANDBAGS / SACO DE CROSSFIT 5 KG> </p>
+
+</div>
+
+        <div class="producto-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_809918-MCO89114090642_082025-O.webp"
+           <p>SET DE 11 BANDAS DE RESISTENCIA CON CUERDAS DE TIRO> </p>
+
+</div>
+      <div class="producto-card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.pUv4PfjJTlOSZlbC0JaSbQHaHa?pid=Api&P=0&h=180" 
+           <p>SET MANCUERNAS DE VINILO 12 KG> </p>
+
+</div>
+
+       <div class="producto-card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.pUv4PfjJTlOSZlbC0JaSbQHaHa?pid=Api&P=0&h=180"
+           <p>SET MANCUERNAS DE VINILO 12 KG> </p>
+
+</div>
+
+       <div class="producto-card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.pUv4PfjJTlOSZlbC0JaSbQHaHa?pid=Api&P=0&h=180"
+           <p>SET MANCUERNAS DE VINILO 12 KG> </p>
+
+</div>
+       <div class="producto-card">
+            <img src="https://megafoxfit.com/wp-content/uploads/2021/05/1561946813-29-soga-para-biceps-triceps-jpg.jpg" 
+           <p>SOGA TRICEPS PARA POLEA> </p>
+
+</div>
+       <div class="producto-card">    
+        <img src="https://megafoxfit.com/wp-content/uploads/2021/05/1561946813-29-soga-para-biceps-triceps-jpg.jpg"
+           <p>SOGA TRICEPS PARA POLEA> </p>
+
+</div>
+
+
+        <div class="producto-card">
+            <img src="https://megafoxfit.com/wp-content/uploads/2021/05/1561946813-29-soga-para-biceps-triceps-jpg.jpg" 
+           <p>SOGA TRICEPS PARA POLEA> </p>
+
+</div>
+
+     <div class="producto-card">  
+          <img src="https://resources.sport-tiedje.com/bilder/taurus/hantelstaender/tf-rk2215f/taurus_kurzhantelablage_tf-rk2215f_001_1600.jpg"
+           <p>SOPORTE MULTIFUNCIONAL PARA MANCUERNAS 10 PARES> </p>
+
+</div>
+
+       <div class="producto-card">
+            <img src="https://m.media-amazon.com/images/I/71HBJJXgymL.jpg" 
+           <p> CAMINADORA DE CINTA PLANA ELÉCTRICA</p>
+
+</div>
+
+       <div class="producto-card">
+            <img src="https://imagedelivery.net/4fYuQyy-r8_rpBpcY7lH_A/falabellaCO/128310554_01/public"
+           <p> CAMINADORA RESIDENCIAL 1 HP</p>
+
+</div>
+
+      <div class="producto-card">
+            <img src="https://fitbarz.com.gt/wp-content/uploads/2025/03/Maquina-de-Remo-Industrial-AIREMO_destacada.jpg"
+           <p> REMO DE AIRE</p>
+
+</div>
+       <div class="producto-card">
+            <img src="https://i5.walmartimages.cl/asr/8d9ac655-5231-4ac6-8eb9-f9553063ac3d.6cee2bddc2c429a29692f8282dc6a5d5.jpeg?odnHeight=2000&odnWidth=2000&odnBg=ffffff" 
+           <p> TROTADORA CON INCLINACIÓN G2</p>
+
+</div>
+
+
+         <div class="producto-card">
+            <img src="https://i5.walmartimages.cl/asr/d172a333-21e7-4034-a6bc-dd9e903660a5.2a23911ea00c4cf11f6d6918fac53f20.jpeg?odnHeight=2000&odnWidth=2000&odnBg=ffffff" 
+           <p>TROTADORA ELECTRICA G1</p>
+
+</div>
+
+        <div class="producto-card">
+            <img src="https://m.media-amazon.com/images/I/71DBjyLIkvL._AC_SL1500_.jpg" 
+           <p>BANCO MULTIFUNCIONAL AJUSTABLE</p>
+
+</div>
+
+
+       <div class="producto-card">
+            <img src="https://mirfitness.com.ar/wp-content/uploads/Banco-ajustable-multiangular-MIR-profesional-1-2-1000x1000.jpg" 
+           <p>BANCO PROFESIONAL MULTIFUNCIONAL AJUSTABLE</p>
+
+</div>
+
+
+
+
+
+
+
+    </div>
+
+    <div class="botones-container">
+        <button class="boton">Cuello</button>
+        <button class="boton">Fuerza</button>
+    </div>
+
+ 
+    
+
+      
+
+
+
+    </div>
+
+</section>
+</section>
+
+<footer>
+    <p>© 2026 Ser Fit - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>       
